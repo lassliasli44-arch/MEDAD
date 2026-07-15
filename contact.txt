@@ -1,0 +1,37 @@
+
+    type: "whatsapp",
+    label: "واتساب",
+    value: "0550870320",
+    href: "https://wa.me/213550870320",
+  },
+  {
+    type: "telegram",
+    label: "تيليجر",
+    value: "@toumi_fodhil",
+    href: "https://t.me/toumi_fodhil",
+  },
+  {
+    type: "instagram",
+    label: "إنستغر",
+    value: "مداد -|ᴍɪᴅᴀᴅ",
+    href: "https://www.instagram.com/midad._art?igsh=ZmNxYmQ0OTdoa2xn",
+  },
+  {
+    type: "facebook",
+    label: "فيسبوك",
+    value: "TF Toumi Fodhil",
+    href: "https://web.facebook.com/MIDAD.I.ART",
+  },
+  {
+    type: "youtube",
+    label: "يوتيوب",
+    value: "@MIDAD._ART",
+    href: "https://youtube.com/@midad._art?si=ENUXqhSX5B8-FpYa",
+  },
+  {
+    type: "tiktok",
+    label: "تيك توك",
+    value: "مداد -|ᴍɪᴅᴀᴅ",
+    href: "https://www.tiktok.com/@midad.art17?lang=ar",
+  },
+];
